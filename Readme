@@ -1,0 +1,23 @@
+# SmartTask Pro 🚀
+
+**SmartTask Pro** est une application web de gestion de tâches (To-Do List) légère et moderne, développée avec **Python** et le framework **Flask**. Ce projet a été réalisé comme projet de fin de formation pour démontrer les concepts fondamentaux du développement web, du routage et de l'affichage dynamique de données.
+
+## ✨ Fonctionnalités
+- **Ajout de tâches :** Ajoutez rapidement de nouvelles tâches à votre liste via un formulaire simple.
+- **Suppression de tâches :** Supprimez facilement les tâches terminées ou inutiles.
+- **Interface Responsive :** Une interface moderne et adaptée aux mobiles grâce à **Tailwind CSS**.
+- **Rendu Dynamique :** Utilisation des templates **Jinja2** pour afficher les données Python en temps réel sur la page web.
+
+## 🛠️ Technologies Utilisées
+- **Backend :** Python 3.x, Flask
+- **Frontend :** HTML5, Tailwind CSS (via CDN)
+- **Moteur de Templates :** Jinja2
+
+## 🚀 Comment lancer le projet localement
+
+Suivez ces étapes pour installer et exécuter le projet sur votre machine :
+
+1. **Cloner le dépôt :**
+   ```bash
+   git clone [https://github.com/votre-nom-utilisateur/smarttask-pro.git](https://github.com/votre-nom-utilisateur/smarttask-pro.git)
+   cd smarttask-pro
